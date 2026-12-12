@@ -1,1 +1,1 @@
-{"versionCode":168,"versionName":"1.1.66","notes":"环粒子来真的了：木星、土星、天王星自带环，进游戏就能看见；环粒子走解析轨道，不会被算飞，也不拖慢帧率。倒流依旧有效。","apk":"https://aka.doubaocdn.com/s/gIYlbZRSZk"}
+{"versionCode": 169, "versionName": "1.1.66", "notes": "联机大厅改版：开公共房/开私房合并成一个「创建房间」，建房时可改人数上限（2–10，含房主）和可见性（公开进大厅列表 / 隐藏只认四位号）。房间列表与房内状态都按实际上限显示。", "apk": "https://aka.doubaocdn.com/s/dn605BMcGO"}
