@@ -1,1 +1,1 @@
-{"versionCode": 170, "versionName": "1.1.70", "notes": "模组加载器改版：新增「下载模组」按钮，点一下直接打开模组商店网页；新增「导入模组」按钮，用系统文件选择器选 .zooa 导入。选到别的格式不会导入，页面下方红字提示「该文件格式不适配」。按钮排成两行两列。", "apk": "https://aka.doubaocdn.com/s/ib1LjVb0Xz"}
+{"versionCode": 171, "versionName": "1.1.71", "notes": "自动更新改成三个源轮流试（GitHub raw → jsDelivr → GitHub Pages），前一个打不开自动换下一个，国内网络更容易检测到更新。模组加载器仍是「下载模组」「导入模组」双按钮版。", "apk": "https://aka.doubaocdn.com/s/qhUyrM99Ag"}
