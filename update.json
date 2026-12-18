@@ -1,1 +1,1 @@
-{"versionCode": 171, "versionName": "1.1.71", "notes": "主界面版本号改成自动读取真实版本，以后装什么版本就显示什么；更新检查仍是三源兜底（raw → jsDelivr → Pages）。模组加载器带「下载模组」「导入模组」两个新按钮。", "apk": "https://aka.doubaocdn.com/s/8skh24UQJu"}
+{"versionCode": 171, "versionName": "1.1.71", "notes": "主界面版本号改成跟线上走：启动时拉清单，直接显示服务器上的最新版号；跟本机不一致时会标出「本机 v…」。更新检查三源兜底（raw → jsDelivr → Pages）。模组加载器带「下载模组」「导入模组」。", "apk": "https://aka.doubaocdn.com/s/LSUK2ghXSI"}
